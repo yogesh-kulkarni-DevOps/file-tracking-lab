@@ -1,0 +1,11 @@
+# Ignore logs
+*.log
+
+# Ignore environment files
+*.env
+
+# Ignore OS files
+.DS_Store
+
+# Ignore build folder
+dist/
